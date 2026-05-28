@@ -65,7 +65,9 @@ vue-watermark/
 ├── vite.config.js                    # Vite 构建配置
 ├── tutorials/
 │   ├── watermark-feature.md          # 教程①：上传图片并添加水印
-│   └── custom-command.md             # 教程②：封装为 v-watermark 自定义指令
+│   ├── custom-command.md             # 教程②：封装为 v-watermark 自定义指令
+│   ├── advanced-bindvalue.md         # 教程③：高级水印定制（重复、旋转、阴影、设置面板）
+│   └── architecture-deploy.md        # 教程④：项目架构与部署实战
 └── src/
     ├── main.js                       # Vue 应用入口（已注册 v-watermark）
     ├── App.vue                       # 根组件
@@ -139,6 +141,8 @@ vue-watermark/
 |------|------|------|
 | 第 1 章 | 上传图片并添加水印——从零讲解 Canvas 绘制、预览下载到可选参数 | [→ 查看](tutorials/watermark-feature.md) |
 | 第 2 章 | 封装为 `v-watermark` 自定义指令——设计思路、注册方式、在新项目中复用 | [→ 查看](tutorials/custom-command.md) |
+| 第 3 章 | 高级水印定制——重复平铺、旋转原理、阴影效果与设置面板组件详解 | [→ 查看](tutorials/advanced-bindvalue.md) |
+| 第 4 章 | 项目架构与部署实战——分层设计、Composable 模式、构建打包与多平台部署 | [→ 查看](tutorials/architecture-deploy.md) |
 
 ## 📄 许可证
 
